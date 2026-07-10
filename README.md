@@ -1,2 +1,2 @@
-# Luxury-perfume-catalogue_women
+# Luxury-perfume-catalogue
 Perfume collection
